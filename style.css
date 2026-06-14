@@ -1,0 +1,319 @@
+:root{
+    --accent:rgb(29, 108, 255);
+}
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family:sans-serif
+}
+
+/* nav */
+
+nav{
+    background-color:rgba(0, 0, 0, 0.87);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+    height: 40px;
+    width: 100%;
+    color: rgb(185, 185, 185);
+    position:fixed;
+}
+.nav-logo{
+    font-size: 21px;
+}
+.nav-icone{
+    display: flex;
+    gap: 20px;
+}
+.nav-items{
+    list-style: none;
+    display: flex;
+    gap: 30px;
+    font-size: 12px;
+}
+.icone-sm{
+    display: none;
+}
+
+/* section1 */
+
+.section1{
+    
+    background-color: black;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.s1-img1{
+    /* background-color: #acf5ff; */
+    background-image: url(./accets/hero_logo_wwdc26__bd7j9tmlvnde_large.png);
+    background-size:auto;
+    background-repeat: no-repeat;
+    background-position-y:bottom;
+    background-position-x: center;
+
+    width: 100%;  
+    height: 180px; 
+}
+.s1-text{
+    /* background-color: #eef7a1; */
+    max-width: 650px;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    color: white;
+    margin: -20px 30px 0 30px;
+}
+.s1-text>p{
+    font-size:17px;
+    color: rgb(167, 167, 167);
+}
+.s1-text > h2{
+    font-weight: 100;
+    font-size:1.6em;
+}
+.s1-img2{
+    /* background-color: #b9f7a1; */
+    margin-top: 20px;
+}
+.s1-img2>img{
+    width: 100%;
+}
+.s1-img2>.img2{
+    display: none;
+}
+
+/* btn */
+.s1-btns{
+
+    /* background-color: #fff; */
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    column-gap: 10px;
+    row-gap: 10px;
+    padding: 20px 0;
+    width: 100%;
+}
+.s1-btn{
+    font-size:17px;
+    padding: 10px 20px;
+    border-radius: 30px;
+    border:1px solid var(--accent);
+}
+.s1-btn1{
+    color: white;
+    background-color:var(--accent);
+}
+.s1-btn2{
+    background-color:transparent;
+    color: var(--accent);
+}
+
+/* section2 */
+
+.s-all{
+    width: 100%;
+    background-size:cover;
+    background-position: center;
+    height:100vh;
+    margin-top: 10px;
+}
+
+
+.section2{
+    background-image: url(./accets/hero_iphone_family__be5jkzxszb1e_medium_2x.jpg);
+}
+.section3{
+    background-image: url(./accets/hero_fd26__c9vr0hxu24eq_large.jpg);
+}
+.section4{
+    background-image: url(./accets/promo_college_students_2026__b8cb1kmdv32a_large_2x.jpg);
+}
+
+.text-item, .text-items{
+margin: auto;
+/* background-color: pink; */
+width:fit-content;
+text-align: center;
+padding-top: 40px;
+
+}
+.text-items{
+    width: 60%;
+}
+
+
+.text-item>h2{
+    font-size:4em;    
+}
+.text-items>h2{
+    font-size: 2.7em;
+}
+.text-items>p{
+    font-size: 1.5em;
+}
+.text-item>p{
+    font-size: 2em
+}
+.main-Section{
+    display: flex;
+    flex-wrap: wrap;
+    gap:10px;
+    margin-top: 10px;
+    justify-content: center;
+}
+
+.chld-sec{
+    background-position:center;
+    background-size:cover;
+    width: 49%;
+    height: 90vh;
+}
+.chld-sec1{
+    background-image: url(./accets/promo_macbook_air_m5__e5xk2yysqiie_large_2x.jpg);
+}
+.chld-sec2{
+    background-image: url(./accets/promo_ipad_air_m4__bgcv7t286k8y_large_2x.jpg);
+}
+.chld-sec3{
+    background-image: url(./accets/promo_macbook_pro__c9td9w1mc8ia_large.jpg);
+    color: white;
+}
+.chld-sec4{
+    background-image: url(./accets/promo_apple_watch_series_11__gnlwqxe1jlu2_large_2x.jpg);
+}
+.chld-sec5{
+    background-image: url(./accets/promo_apple_card_airpods__dpbuw4e90126_large_2x.jpg);
+}
+.chld-sec6{
+    background-image: url(./accets/promo_iphone_tradein__e4hrjxmgmf0i_large_2x.jpg);
+}
+.section-last{
+    max-width: 1024px;
+    /* background-color: rgb(65, 224, 252); */
+    margin: 20px auto;    
+}
+.section-last>ol{
+    margin-left: 20px;
+    color: rgb(134, 134, 134);
+}
+.section-last>p,.section-last>ol>li>p{
+   margin-bottom: 10px;
+   line-height: 20px;
+   font-size: 14px;
+    color: rgb(134, 134, 134);
+
+}
+.f-Items{
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    max-width: 1024px;
+    border-bottom:2px solid gray;
+    border-top:2px solid gray;
+    list-style: none;
+    margin: 20px auto;
+    padding: 20px 0;    
+
+}
+.l-box>ul{
+    list-style: none;
+    color: rgb(134, 134, 134);
+    line-height: 40px;
+    font-size:15px;
+
+}
+.f-Heading{
+    color: black;
+ 
+}
+
+
+
+
+
+
+
+
+
+
+
+
+@media screen and (max-width:930px) {
+    .nav-items{
+        display: none;
+    }
+    nav{    
+        justify-content: space-between;
+        padding:0 30px 0 30px;
+    }
+    .icone-sm{
+        display: block;
+    }
+    .text-item>h2{
+    font-size:3em;    
+    }
+    .text-item>p{
+        font-size: 1.5em
+    }
+}
+
+@media screen and (max-width:700px){
+    .chld-sec{
+        width: 100%;
+    }
+}
+@media screen and (max-width:425px) {
+    .s1-img1{
+        background-size:80%;
+        height:40vw;
+    }   
+    .s1-text > h2{
+        font-size: 19px;
+    }
+    .s1-text>p{
+        font-size:15px;
+        color: rgb(167, 167, 167);
+        
+    }
+    .s1-btn{
+        font-size:14px;
+    }
+    .s1-img2>.img2{
+        display: block;
+    }
+    .s1-img2>.img1{
+        display: none;
+    }
+    .text-item>h2{
+    font-size:2em;    
+    }
+    .text-items>h2{
+    font-size: 2em;
+    }
+    .text-item>p,.text-items>p{
+        font-size: 1em
+    }
+    .s-all>.text-item{
+        padding-top: 30px;
+    }
+    .s-all{
+        height: 65vh;
+    }
+    .s1-btn{
+        padding: 5px 15px;
+    }
+    .text-items{
+    width: 80%;
+    }
+    .f-Items{
+        flex-direction: column;
+        padding-left: 30px;
+    }
+
+}
